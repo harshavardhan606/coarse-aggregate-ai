@@ -1,7 +1,7 @@
 streamlit
 opencv-python-headless
-numpy
+numpy== 2.4.6
 pandas
-scikit-learn
-joblib
+scikit-learn== 1.6.1
+joblib== 1.6.0
 matplotlib
